@@ -1,0 +1,60 @@
+name: "报告使用问题"
+description: "安装失败、界面异常或结果与预期不符时，请用教学示例描述问题。"
+title: "【使用问题】"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **这是公开反馈区，任何人都能看到标题、正文和附件。**
+        请用教学示例或虚构数据说明问题，无需上传文件。请勿粘贴实验原图、真实数据、项目名、姓名、路径、日志、聊天记录、密钥或内部代码。
+        如果问题涉及敏感信息或安全漏洞，请不要在这里披露细节。
+        [先看安装与常见问题](https://bioagent-lab.github.io/BioSenpai/#guide) · [查看隐私与使用说明](https://github.com/BioAgent-Lab/BioSenpai/blob/main/docs/隐私与使用说明.md)
+  - type: input
+    id: environment
+    attributes:
+      label: "使用环境"
+      description: "请填写软件版本、安装方式和 Windows 版本。不清楚的部分可以写“不确定”。"
+      placeholder: "例如 V1.0.0，标准安装版，Windows 11"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: "在哪一步遇到问题？"
+      options:
+        - "下载、安装或启动"
+        - "桌宠或工作台"
+        - "项目与文件导入"
+        - "实验分析与统计"
+        - "绘图、排版与导出"
+        - "Bio Agent 本机执行"
+        - "Bio Agent 外部模型或联网检索"
+        - "其他或不确定"
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: "怎样重现？"
+      description: "按顺序写下点击过的按钮。无法在教学示例中重现时，仅描述现象即可。"
+      placeholder: |
+        1. 新建练习项目，打开 BCA
+        2. 点击「载入教学示例」
+        3. 打开「3 标准曲线」，点击「PNG 300」
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: "希望看到什么？实际发生了什么？"
+      description: "可以补充出现频率和简短的脱敏提示文字。请勿附上完整报错或截图。"
+      placeholder: "希望保存一张图片。点击后没有看到下载记录，每次都能重现。"
+    validations:
+      required: true
+  - type: checkboxes
+    id: public_review
+    attributes:
+      label: "提交前检查"
+      options:
+        - label: "我知道反馈会公开，已检查标题和正文，没有包含敏感资料或附件。"
+          required: true

@@ -1,0 +1,31 @@
+name: "提出功能建议"
+description: "用一个日常场景说明希望改善的操作或新增的功能。"
+title: "【功能建议】"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **这是公开反馈区。** 请只用通用场景或虚构例子，不要附上真实项目、原始数据、截图、日志、密钥、内部代码或未公开的研究方案。
+        [查看开发计划](https://github.com/BioAgent-Lab/BioSenpai/blob/main/docs/开发计划.md) · [查看已有反馈](https://github.com/BioAgent-Lab/BioSenpai/issues)
+  - type: textarea
+    id: context
+    attributes:
+      label: "现在做什么事最费力？"
+      description: "请说明所用模块和遇到的困难，每条建议尽量只写一个需求。"
+      placeholder: "例如，组会前要核对多张图的分组名称，我需要逐张打开对照。"
+    validations:
+      required: true
+  - type: textarea
+    id: goal
+    attributes:
+      label: "你希望怎样操作，看到什么结果？"
+      placeholder: "希望在导出前集中查看各面板的组名，并由我决定要修改哪些内容。"
+    validations:
+      required: true
+  - type: checkboxes
+    id: public_review
+    attributes:
+      label: "提交前检查"
+      options:
+        - label: "我知道建议会公开，已检查标题和正文，没有包含敏感资料或附件。"
+          required: true

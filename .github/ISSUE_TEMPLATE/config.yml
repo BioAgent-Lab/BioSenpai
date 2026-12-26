@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "下载与安装"
+    url: "https://bioagent-lab.github.io/BioSenpai/"
+    about: "选择适合的版本，查看安装图解、常见问题和备份说明。"
+  - name: "隐私与使用说明"
+    url: "https://github.com/BioAgent-Lab/BioSenpai/blob/main/docs/隐私与使用说明.md"
+    about: "了解本地数据、模型联网和公开反馈的注意事项。"
