@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="下载 BioSenpai 简体中文科研工作台，查看安装图解、教学示例、隐私提示和可信度报告。">
+<link rel="icon" href="images/logo.png">
+<title>BioSenpai · 中文下载与使用指南</title>
+<style>
+:root{--navy:#102e4b;--blue:#115b9f;--teal:#006e66;--border:#d8e5f0}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(#ecf6ff,#f6faff 920px);color:var(--navy);font:17px/1.8 system-ui,"Microsoft YaHei",sans-serif;overflow-wrap:anywhere}a{color:var(--blue);text-underline-offset:4px}a:focus-visible,summary:focus-visible{outline:3px solid #da8027;outline-offset:4px}a:hover{color:var(--teal)}nav,header,main,footer{width:min(1140px,92%);margin:auto}nav,nav a:first-child{display:flex;align-items:center}nav{padding:22px 0;gap:26px;font-size:15px}nav a{text-decoration:none;font-weight:650}nav a:first-child{margin-right:auto;gap:9px;font-size:20px;color:var(--navy)}nav img{width:46px;height:46px;border-radius:14px}
+header{display:grid;grid-template-columns:1fr 1.16fr;align-items:center;gap:4%;padding:48px 0}h1{font-size:clamp(36px,4vw,55px);line-height:1.23;letter-spacing:-.03em;margin:14px 0 20px}p{margin:12px 0}.meta{color:var(--teal);font-weight:650;font-size:15px}header img{display:block;width:100%;border-radius:18px;box-shadow:0px 16px 52px #25508126;border:1px solid #fff}.cta{display:inline-flex;align-items:center;justify-content:center;background:#095b9e;color:white;gap:18px;padding:14px 24px;border-radius:14px;font-size:21px;font-weight:bold;text-decoration:none;margin:15px 0 3px;box-shadow:0 5px 16px #095b9e20}.cta:hover{color:white;background:var(--teal)}.cta small{font-size:14px;font-weight:450}.hint,footer,em{font-size:14px;color:#435e76}
+section,details{border-radius:20px;background:white;border:1px solid var(--border);margin:0 0 18px;padding:24px 30px}summary{font-size:21px;font-weight:700;cursor:pointer;color:#154778}summary::marker{color:#117772}h2{font-size:26px;line-height:1.4;margin:0 0 13px}h3{color:var(--teal);font-size:19px}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:34px}.steps b{display:block;color:var(--teal);font-size:19px;margin:0 0 6px}.steps p{margin:0}article{max-width:850px;margin:24px auto 8px}article img{display:block;max-width:100%;max-height:555px;margin:20px auto;border-radius:12px;border:1px solid var(--border)}hr{margin:38px 0;border:0;border-top:1px solid var(--border)}pre,blockquote{background:#edf7f8;padding:14px 20px;margin:20px 0;white-space:pre-wrap;border-radius:12px}pre,code{word-break:break-all;font-size:14px}table{border-collapse:collapse;width:100%;font-size:15px}td,th{text-align:left;padding:10px;border:1px solid var(--border)}th{background:#eaf3fc}.links{display:flex;gap:8px 26px;flex-wrap:wrap;font-weight:600;margin:16px 0}footer{padding:12px 0 56px}
+@media(max-width:850px){header,.steps{grid-template-columns:1fr;gap:18px}header{padding:18px 0 26px}nav{gap:14px;font-size:14px;flex-wrap:wrap;padding:14px 0}nav a:first-child{font-size:17px}nav img{width:34px;height:34px}section,details{padding:20px 16px}body{font-size:16px}summary{font-size:18px}td,th{padding:6px;font-size:14px}ol,ul{padding-left:22px}h2{font-size:22px}.cta{width:100%}.links{column-gap:14px}}
+</style>
+<nav><a href="#top"><img src="images/logo.png" alt="">BioSenpai</a><a href="#guide">安装图解</a><a href="#report">可信度报告</a></nav>
+<header id="top"><div><div class="meta">BioAgent Lab　/　正式版 V1.0.0</div>
+<h1>本地科研工作台</h1>
+<p>把实验文件、分析结果和论文组图放在一起。<br>先用内置教学数据做出第一张图。</p>
+<a class="cta" href="https://github.com/BioAgent-Lab/BioSenpai/releases/download/v1.0.0/BioSenpai-V1.0.0-Standard-Setup-x64.exe">↓ 下载标准安装版 <small>约 82 MiB</small></a>
+<p class="hint">Windows 10 / 11 · 64 位 · 简体中文 · 已内置 Python<br>请在电脑上下载，预留 2 GB 空间。需 .NET Framework 4.8。</p>
+<div class="links"><a href="#other">离线版和便携版</a><a href="https://github.com/BioAgent-Lab/BioSenpai/releases/download/v1.0.0/BioSenpai-Guide-zh-CN.pdf">新手指南 PDF</a></div>
+</div><a href="images/home.png"><img src="images/home.png" alt="工作台首页，可点击放大查看实验入口"></a></header>
+<main>
+<section><h2>第一次使用</h2>
+<div class="steps"><p><b>01　下载一个文件</b>点上方蓝色按钮，按 Ctrl + J 找到下载的文件，文件名包含 Standard。</p><p><b>02　双击安装</b>核对文件后点击「开始安装」，完成后点击「启动 BioSenpai」。本地计算无需模型密钥。</p><p><b>03　试做第一张图</b>点「新建项目」，选择 BCA → 载入教学示例 → 3 标准曲线，再点 PNG 300 保存。</p></div>
+<p class="hint">本版尚未签名，请先<a href="#check">核对文件校验值</a>。系统拦截时请保留安全防护并联系管理员。标准版在缺少 WebView2 时会联网补装。</p></section>
+<details id="other"><summary>其他版本 · 只选一个下载</summary>
+<p><a href="https://github.com/BioAgent-Lab/BioSenpai/releases/download/v1.0.0/BioSenpai-V1.0.0-Setup-x64.exe">下载完整离线安装版（约 361 MiB）</a>　内含 WebView2 离线组件，适合网络受限的电脑。</p>
+<p><a href="https://github.com/BioAgent-Lab/BioSenpai/releases/download/v1.0.0/BioSenpai-V1.0.0-Win64.zip">下载便携版（约 79 MiB）</a>　全部解压到可写文件夹，运行 BioSenpai.exe。项目和设置独立保存。</p></details>
+<details id="guide"><summary>新手图文指南 · 安装、出图、助手与备份</summary><article><h2>第一次安装 BioSenpai</h2>
+<p><strong>第 1 步　<a href="https://github.com/BioAgent-Lab/BioSenpai/releases/download/v1.0.0/BioSenpai-V1.0.0-Standard-Setup-x64.exe">在电脑上下载标准安装版</a></strong></p>
+<p>适用 Windows 10 / 11 的 64 位电脑。预留 2 GB 空间，系统需具备 .NET Framework 4.8。程序已内置 Python。下载后在浏览器按 <strong>Ctrl + J</strong>，找到名称含 <strong>Standard-Setup-x64.exe</strong> 的文件。</p>
+<p><strong>第 2 步　核对后双击，点「开始安装」</strong></p>
+<p>本版程序暂未签名。先对照<a href="#check">可信度报告</a>检查文件。遇到系统拦截，请保留安全防护并联系管理员。第一次使用可保留默认位置和桌面快捷方式，无需导入旧数据。</p>
+<p><img src="images/setup.png" alt="标准版安装向导示意，保留默认选项，点击右下角开始安装"></p>
+<p><em>根据本版向导模板绘制。图中用 %LOCALAPPDATA% 代替个人目录，电脑上会显示实际路径。</em></p>
+<p><strong>第 3 步　点击「启动 BioSenpai」</strong></p>
+<p>下次可从桌面或开始菜单打开。缺少 WebView2 时，标准版会联网补装。实验室电脑不能联网时，改用<a href="https://github.com/BioAgent-Lab/BioSenpai/releases/download/v1.0.0/BioSenpai-V1.0.0-Setup-x64.exe">完整离线安装版</a>，两个安装包只选一个。</p>
+<hr>
+<h2>用教学示例做出第一张图</h2>
+<p>先不要导入自己的实验数据。在首页左上角点 <strong>新建项目</strong>，取名「练习」，然后在「开始实验」里选择 <strong>BCA</strong>。</p>
+<p><img src="images/home.png" alt="工作台首页，左上角新建项目，开始实验区域可选择 BCA"></p>
+<h3>从空表开始</h3>
+<p>打开后看见空白表格是正常的。在表格上方靠右找到 <strong>载入教学示例</strong>。点击后等待提示「已载入合成教学示例」，再点上方 <strong>3 标准曲线</strong>。</p>
+<p><img src="images/start.png" alt="BCA 空表界面，右上角有载入教学示例按钮"></p>
+<p><em>首次练习请使用单独的项目，避免把示例与自己的结果存到一起。</em></p>
+<hr>
+<h2>看懂曲线，再导出图</h2>
+<p>默认示例应显示 <strong>R² 为 0.99984、可报告 5 / 6</strong>。红色标记提示有孔超出校准范围。先查看「4 样品浓度」中的提示，超范围样品不能直接外推。</p>
+<p><img src="images/curve.png" alt="教学示例标准曲线与可报告样品计数"></p>
+<h3>保存一张图片</h3>
+<p>回到「3 标准曲线」，点击图上方的 <strong>PNG 300</strong>。需要后续编辑时选 <strong>矢量 SVG</strong>。浏览器打开的工作台可按 <strong>Ctrl + J</strong> 查看下载。导出 PDF 需可用的 Edge、Chrome 或 Inkscape。</p>
+<h3>继续整理论文图版</h3>
+<p>从首页「科研绘图」打开「论文多图排版画板」。放入图后逐一检查各面板的字母、分组、单位、图例和导出尺寸。合成示例只供练习，请勿与真实结果混排。</p>
+<blockquote>
+<p><strong>结果能不能直接用？</strong> 看见曲线只说明完成了计算。请对照原表复核空白、分组、重复和异常值。技术复孔不能直接算作独立生物学重复。</p>
+</blockquote>
+<hr>
+<h2>让助手帮你梳理进度</h2>
+<p>点击右上角 <strong>Bio Agent</strong>。先确认当前项目，再看输入区的模式。显示「本机执行」时使用本地工具，日常计算无需购买模型服务。</p>
+<p><img src="images/agent.png" alt="本机模式下的助手面板，右下角显示本机执行"></p>
+<h3>需要连接 DeepSeek 时</h3>
+<ol>
+<li>点助手右上角的齿轮，选择 DeepSeek 模板，填写自己的接口密钥和账号可用的模型名，保存。服务商可能收费。</li>
+<li>回到输入区点 <strong>切换到模型</strong>。需要联合分析时选「联合分析资料与进度」，只选已授权且脱敏的片段。可问「哪些结果已核对？还有哪些任务只是在排期？请列出依据。」</li>
+<li>按回车打开预览，核对服务地址、问题、历史、项目摘要与正文片段，确认无误再点 <strong>确认发送</strong>。不确定就取消。联网检索另行控制。</li>
+</ol>
+<p><strong>没有「切换到模型」？</strong> 先检查是否已选项目、保存了模型配置，并查看「项目权限与自定义系统提示词」。桌宠可能打开另一份安装目录，请核对数据目录。没有外发授权时继续使用本机模式。</p>
+<hr>
+<h2>常见问题与备份</h2>
+<h3>启动后没有窗口，或只看到白屏</h3>
+<p>先等待启动检查完成。右击任务栏通知区域的托盘图标，尝试显示工作台或打开浏览器。也可关闭硬件加速后重启。若提示缺少 WebView2，在管理员许可下使用完整离线版补装。</p>
+<h3>下载到了压缩包</h3>
+<p>若文件名是 <strong>BioSenpai-V1.0.0-Win64.zip</strong>，请全部解压至可写文件夹，再运行 <strong>BioSenpai.exe</strong>。如果解压后只有说明和截图，说明下到了 GitHub 的仓库快照，请<a href="https://github.com/BioAgent-Lab/BioSenpai/releases/download/v1.0.0/BioSenpai-V1.0.0-Standard-Setup-x64.exe">改点标准版下载</a>。</p>
+<h3>找不到原来的项目</h3>
+<p>安装版与便携版分别保存项目与模型设置。先通过托盘打开数据目录，核对启动的是哪一版。安装版数据位于 <code>%LOCALAPPDATA%\BioSenpai\Data</code>。便携版数据在程序旁的 <code>BioSenpai_Data</code> 文件夹。</p>
+<h3>升级或更换电脑</h3>
+<p>退出工作台和桌宠，将数据目录备份到受控位置，确认备份完整后再升级。不要把自己的数据目录、模型设置、浏览器资料或聊天记录打包分享给同事。</p>
+<h3>遇到问题如何反馈</h3>
+<p>记录版本、系统、点击顺序和提示文字。优先尝试用教学数据复现。截图前遮住用户名、课题名、文件路径、密钥和未公开的数据。公开仓库里的反馈任何人都能看到。</p>
+<p><a href="https://github.com/BioAgent-Lab/BioSenpai">返回中文下载页</a>　·　<a href="#report">查看可信度报告</a>　·　<a href="https://github.com/BioAgent-Lab/BioSenpai/releases/download/v1.0.0/SHA256.txt">获取文件校验值</a></p>
+</article></details>
+<details id="report"><summary>可信度报告 · 验证记录、已知限制与文件校验</summary><article><h2>BioSenpai 可信度报告</h2>
+<p><strong>V1.0.0　·　Windows 64 位　·　2026 年 12 月 27 日　·　开发组自测</strong></p>
+<p>本报告说明本版检查了什么、如何复核，以及哪些问题仍需人工判断。适用于科研与教学，未经独立机构认证或临床验证，不能用于诊断或治疗决策。</p>
+<h3>正式成品的检查结果</h3>
+<table>
+<thead>
+<tr>
+<th>检查对象</th>
+<th>观察结果</th>
+<th>适用范围</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>分发文件</td>
+<td>标准版、离线版、便携版的 SHA-256 与打包记录相符</td>
+<td>文件一致性</td>
+</tr>
+<tr>
+<td>内嵌程序</td>
+<td>构建时核对两款安装包内的应用压缩包与便携版一致</td>
+<td>三种分发形式的应用内容</td>
+</tr>
+<tr>
+<td>解压与启动</td>
+<td>2,173 个压缩包条目解压完成，程序报告版本 1.0.0</td>
+<td>本机临时目录启动</td>
+</tr>
+<tr>
+<td>空白工作区</td>
+<td>项目列表为空，默认离线配置，无预置模型密钥</td>
+<td>全新数据目录</td>
+</tr>
+<tr>
+<td>助手发送</td>
+<td>本机模拟服务在确认后收到 1 次请求，取消保留草稿</td>
+<td>桌宠入口与确认流程</td>
+</tr>
+</tbody></table>
+<h3>哪些材料经过检查</h3>
+<p>打包时筛查了构建路径、敏感文件名及 214 个应用资源，未命中当时设定的凭据、私人目录及业务数据规则。公开图例使用教学数据。筛查受规则覆盖范围限制，不能保证发现所有潜在风险。</p>
+<h3>仍然需要注意</h3>
+<ul>
+<li>安装程序和主应用未做发布者代码签名。微软运行组件的签名只覆盖该组件。</li>
+<li>本轮未在第二台电脑实测安装、覆盖升级或卸载。不同系统策略、字体和浏览器内核可能影响运行。</li>
+<li>以下数值来自指定合成示例。真实图像分割、统计推断和模型建议需要结合原始记录与独立参照复核。</li>
+</ul>
+<hr>
+<h2>用内置示例复核结果</h2>
+<p>在独立练习项目中选择 <strong>BCA → 载入教学示例 → 3 标准曲线</strong>，不更改默认参数。下列结果取自 V1.0.0 成品界面。用于核对软件的计算与提示，不构成实验操作建议。</p>
+<p><img src="images/curve.png" alt="正式版教学示例，显示标曲、有效范围和超范围提示"></p>
+<h3>三项可重复检查</h3>
+<ol>
+<li><strong>显示值</strong>　预设为二次多项式。空白均值 0.0850，R² 为 0.99984，校准范围 0–2000 μg/mL，可报告 5 / 6。拟合优度不能衡量所有样品的准确度。</li>
+<li><strong>算术复核</strong>　点「5 WB 上样计划」，对照行 Control-1 的显示值为 3.187。按界面默认值手算，20 ÷ 3.187 ≈ 6.28，表中 6.28 + 9.72 + 4.00 = 20.00。结果与界面保留两位小数的显示一致。</li>
+<li><strong>异常处理</strong>　Drug-High 行标记「不可行」，Tissue-High 超范围行的原液体积显示为横线。表格较窄时向右滚动查看「可行性」和「提示」。请勿把横线当作零。</li>
+</ol>
+<blockquote>
+<p>此处只独立复核了示例中的算术关系。标曲数值与异常提示是界面观察记录，未对全部算法进行独立软件交叉验证。</p>
+</blockquote>
+<hr>
+<h2>开发回归与模型验证</h2>
+<h3>发布前的开发记录</h3>
+<p>开发阶段的自动化回归最终 <strong>353 项通过、0 项失败</strong>，有 1 条框架弃用提示。首次运行中一项合成测试未开启联网授权，补齐测试前提并调整模拟流式结束事件后复跑通过。之后另做 100 项针对性回归，全部通过，范围与前者有重叠。</p>
+<p>另有 5 组界面检查通过，覆盖项目文件移交、原图配对、负值坐标、归档核对、SVG 导入与绘图交互等。上述记录早于最终封装，不能等同于对每台电脑、每个模块和全部输入的验证。</p>
+<h3>Bio Agent 与研究进度</h3>
+<p>发布前曾用两个合成课题与 DeepSeek 进行 <strong>5 次真实请求</strong>，其中 4 次流式、1 次普通。模型依赖本机计算摘要及获准的文字片段。此次联调没有发送真实课题或原图，本次分发整理也没有新增外部模型调用。</p>
+<table>
+<thead>
+<tr>
+<th>给出的信息</th>
+<th>在合成案例中观察到的表现</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>没有组别和数字的对应关系</td>
+<td>指出信息不足，未强行给出对应关系</td>
+</tr>
+<tr>
+<td>补充更正后的结果与核对记录</td>
+<td>将 −24.756% 解释为面积扩大，将 +52.765% 解释为面积缩小</td>
+</tr>
+<tr>
+<td>提供排期和已完成项</td>
+<td>区分已完成的配色与尚在排期的读板</td>
+</tr>
+</tbody></table>
+<p>模型曾重复列出核查建议，也出现过答复超出要求长度的情况。这些少量样例不能推算准确率。模型不会仅凭摘要看见原始图片，不能替代原图复核、统计审核或研究者判断。</p>
+<h3>使用前的隐私检查</h3>
+<p>优先使用「本机执行」。使用外部模型时先检查项目权限，再逐项核对发送预览。问题、历史和摘要本身也可能识别出课题。即便未上传附件，也应确认数据可外发。外部服务的保存与处理方式由服务商和所在机构的约定决定。</p>
+<hr>
+<h2 id="check">核对下载文件</h2>
+<p><strong>先确认来源</strong>　浏览器地址应属于 <a href="https://github.com/BioAgent-Lab/BioSenpai/releases/tag/v1.0.0">BioAgent-Lab / BioSenpai 的 V1.0.0 发布页</a>。未签名的安装程序可能触发 Windows 安全提示，请勿关闭防护。</p>
+<h3>怎样查看 SHA-256</h3>
+<ol>
+<li>在下载文件夹的空白处右击，选择「在终端中打开」。也可以在文件夹地址栏输入 <code>powershell</code> 后按回车。</li>
+<li>复制下方命令，按回车。使用其他版本时，把引号内的文件名换成实际文件名。</li>
+<li>将输出的 64 个字符与对应条目逐位核对，大小写无关。如果不一致，请停止运行并从发布页重新下载。</li>
+</ol>
+<pre><code class="language-powershell">(Get-FileHash -Algorithm SHA256 -LiteralPath &quot;.\BioSenpai-V1.0.0-Standard-Setup-x64.exe&quot;).Hash
+</code></pre>
+<h3>标准安装版 · 85,686,272 字节</h3>
+<p><code>BioSenpai-V1.0.0-Standard-Setup-x64.exe</code></p>
+<p><code>91B656526C27D96C74C9DCB233B0E2A8E2F93B380895E9246098BC01FA3BD6C7</code></p>
+<h3>完整离线安装版 · 378,889,216 字节</h3>
+<p><code>BioSenpai-V1.0.0-Setup-x64.exe</code></p>
+<p><code>3CD83D310CF8C7FD3F06390F6D8E29B764DE840491F2806F2585A27BD6750BE1</code></p>
+<h3>便携版 · 82,586,039 字节</h3>
+<p><code>BioSenpai-V1.0.0-Win64.zip</code></p>
+<p><code>FE0E549EC6D340F2120262AE7524449EDCDFB058A31A82FF698E2EEBE9265DE7</code></p>
+<p><a href="https://github.com/BioAgent-Lab/BioSenpai/releases/download/v1.0.0/SHA256.txt">下载全部文件的校验清单</a>　·　<a href="https://github.com/BioAgent-Lab/BioSenpai">返回中文下载页</a></p>
+<blockquote>
+<p>校验值一致仅表示文件内容与参考文件相同，不能证明发布者身份、程序安全性或科学结果正确性。</p>
+</blockquote>
+</article></details>
+<section><h2>保护课题资料</h2><p>日常计算可以离线使用。使用外部模型时，问题、历史、项目摘要和所选片段可能发往服务商。请只使用已获授权的脱敏材料，发送前逐项检查预览。科研结论需人工复核。</p>
+<div class="links"><a href="https://github.com/BioAgent-Lab/BioSenpai/releases/download/v1.0.0/BioSenpai-Validation-zh-CN.pdf">可信度报告 PDF</a><a href="https://github.com/BioAgent-Lab/BioSenpai/releases/download/v1.0.0/SHA256.txt">校验清单</a><a href="https://github.com/BioAgent-Lab/BioSenpai/releases/tag/v1.0.0">查看发布记录</a></div></section></main>
+<footer>BioAgent Lab　·　BioSenpai V1.0.0　·　科研与教学用途</footer>
+<script>
+function openSection(){const el=document.getElementById(location.hash.slice(1));if(el){const box=el.closest('details');if(box)box.open=true;el.scrollIntoView()}}
+window.addEventListener('hashchange',openSection);if(location.hash)openSection();
+</script>
+</html>
+
