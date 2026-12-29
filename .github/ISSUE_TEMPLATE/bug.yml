@@ -14,7 +14,7 @@ body:
     attributes:
       label: "使用环境"
       description: "请填写软件版本、安装方式和 Windows 版本。不清楚的部分可以写“不确定”。"
-      placeholder: "例如 V1.0.0，标准安装版，Windows 11"
+      placeholder: "例如 V2.0.0，标准安装版，Windows 11"
     validations:
       required: true
   - type: dropdown
