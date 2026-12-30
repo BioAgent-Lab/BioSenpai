@@ -1,8 +1,9 @@
-![BioSenpai · 你的桌面科研师姐。实验分析、论文组图和课题进度，在一处查看。](docs/brand/product.png)
+![BioSenpai · Redox BioMed Senpai · 你的桌面科研师姐](docs/brand/product.png)
 
 <div align="center">
 
-**V2.0.0 正式版　 · 　Windows 10 / 11 64 位　 · 　简体中文**
+**Redox BioMed Senpai** · 实验分析、科研绘图与课题管理<br>
+V2.0.0 正式版 · Windows 10 / 11 64 位 · 简体中文
 
 [![下载 BioSenpai 标准安装版，约 82 MiB](docs/images/download.png)](https://github.com/BioAgent-Lab/BioSenpai/releases/download/v2.0.0/BioSenpai-V2.0.0-Standard-Setup-x64.exe)
 
