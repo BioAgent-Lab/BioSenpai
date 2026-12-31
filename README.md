@@ -7,7 +7,7 @@ V2.0.0 正式版 · Windows 10 / 11 64 位 · 简体中文
 
 [![下载 BioSenpai 标准安装版，约 82 MiB](docs/images/download.png)](https://github.com/BioAgent-Lab/BioSenpai/releases/download/v2.0.0/BioSenpai-V2.0.0-Standard-Setup-x64.exe)
 
-[直接下载标准版](https://github.com/BioAgent-Lab/BioSenpai/releases/download/v2.0.0/BioSenpai-V2.0.0-Standard-Setup-x64.exe)　 · 　[中文下载页](https://bioagent-lab.github.io/BioSenpai/)　 · 　[看 28 秒演示](https://bioagent-lab.github.io/BioSenpai/#demo)　 · 　[图文指南](docs/上手指南.md)　 · 　[可信度报告](docs/可信度报告.md)
+[直接下载标准版](https://github.com/BioAgent-Lab/BioSenpai/releases/download/v2.0.0/BioSenpai-V2.0.0-Standard-Setup-x64.exe)　 · 　[中文下载页](https://bioagent-lab.github.io/BioSenpai/?utm_source=github)　 · 　[看 28 秒演示](https://bioagent-lab.github.io/BioSenpai/?utm_source=github#demo)　 · 　[图文指南](docs/上手指南.md)　 · 　[可信度报告](docs/可信度报告.md)
 
 [BioAgent Lab](https://github.com/BioAgent-Lab) 出品　 · 　由 [@renliangll](https://github.com/renliangll) 和 [@GivingupCoke](https://github.com/GivingupCoke) 共同开发。
 
@@ -54,7 +54,7 @@ V2.0.0 正式版 · Windows 10 / 11 64 位 · 简体中文
 
 ## 从项目文件到论文图版
 
-「项目文件」识别到支持的原图或表格后，核对目标模块与分组，再送入对应的实验模块。下面的动图使用合成材料演示功能，[也可以连起来看](https://bioagent-lab.github.io/BioSenpai/#demo)。
+「项目文件」识别到支持的原图或表格后，核对目标模块与分组，再送入对应的实验模块。下面的动图使用合成材料演示功能，[也可以连起来看](https://bioagent-lab.github.io/BioSenpai/?utm_source=github#demo)。
 
 | 选取 WB 条带，检查预览 | 调整图表配色 |
 | :---: | :---: |
